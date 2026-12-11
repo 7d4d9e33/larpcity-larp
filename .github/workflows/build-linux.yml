@@ -16,4 +16,4 @@ jobs:
       contents: read
     uses: $/.github/workflows/app-builder-linux.yml
     with:
-      skip-diag-build: false
+      skip-diag-build: ${{ inputs.skip-diag-build == true }}
