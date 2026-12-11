@@ -14,6 +14,6 @@ jobs:
   build-app:
     permissions:
       contents: read
-    uses: $/.github/workflows/app-builder/linux.yml
+    uses: $/.github/workflows/app-builder-linux.yml
     with:
       skip-diag-build: false
