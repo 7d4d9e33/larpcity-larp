@@ -1,0 +1,19 @@
+name: Build App (Windows Host)
+
+on:
+  push:
+    branches:
+      - "main"
+  workflow_dispatch:
+    inputs:
+      skip-diag-build:
+        type: boolean
+        default: false
+
+jobs:
+  build-app:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/app-builder/windows.yml
+    with:
+      skip-diag-build: false
