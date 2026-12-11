@@ -76,7 +76,7 @@ jobs:
         with:
           name: larp-${{ matrix.profile }}-${{ matrix.target }}
           path: |
-            target/${{ matrix.target }}/${{ matrix.profile }}/shader-replace
+            target/${{ matrix.target }}/shader-replace
             target/${{ matrix.target }}/${{ matrix.profile }}/larp
             target/${{ matrix.target }}/${{ matrix.profile }}/larp.exe
           compression-level: 9
